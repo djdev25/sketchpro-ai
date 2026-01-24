@@ -1,0 +1,6 @@
+
+name = "sketchpro-ai"
+pages_build_output_dir = "dist"
+
+[vars]
+# API_KEY is managed via Cloudflare Pages Environment Variables in the Dashboard

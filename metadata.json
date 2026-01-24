@@ -1,0 +1,8 @@
+
+{
+  "name": "SketchPro AI",
+  "description": "Convert hand-drawn sketches or uploaded images into professional, high-quality digital sketches using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
